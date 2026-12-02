@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Velocity Rush">
+  <rect width="64" height="64" rx="14" fill="#070b18"/>
+  <path d="M8 40c6-10 14-16 24-16s18 6 24 16" fill="none" stroke="#ff2fa8" stroke-width="3" stroke-linecap="round"/>
+  <path d="M14 36h36l-4 8H18z" fill="#e8352f"/>
+  <path d="M20 36l4-8h16l4 8" fill="#2ff0ff"/>
+  <circle cx="22" cy="46" r="5" fill="#dfe3ee"/>
+  <circle cx="42" cy="46" r="5" fill="#dfe3ee"/>
+  <circle cx="22" cy="46" r="2" fill="#10131c"/>
+  <circle cx="42" cy="46" r="2" fill="#10131c"/>
+</svg>
